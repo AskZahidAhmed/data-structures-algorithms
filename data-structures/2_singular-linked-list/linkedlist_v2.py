@@ -25,7 +25,6 @@ class LinkedList:
         while itr:
             count+=1
             itr = itr.next
-
         return count
 
     def insert_at_begining(self, data):
@@ -121,6 +120,7 @@ class LinkedList:
 if __name__ == '__main__':
     ll = LinkedList()
     ll.insert_values(["banana","mango","grapes","orange"])
+    print(ll.get_length())
     ll.print()
     ll.insert_after_value("mango","apple")
     ll.print()

@@ -15,14 +15,11 @@ class SingleLinkedList:
         
         itr = self.head
         ll = ''
-
         while itr:
             ll += str(itr.data)
             if itr.next:
-                ll += ' ---> '
-            
+                ll += ' ---> '          
             itr = itr.next
-
         print(ll)
         
 if __name__ == "__main__":

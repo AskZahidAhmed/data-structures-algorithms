@@ -1,12 +1,3 @@
-# ----------------------------------------------------------------------------
-# File        : array_module_dsa.py
-# Author      : Zahid
-# Created     : February 2026
-# Description : Demonstrates usage of Python's array module (from array import array)
-#               → memory efficient, homogeneous (same type), good for DSA problems
-#               when you need fixed-type numeric data and want to save memory
-# ----------------------------------------------------------------------------
-
 from array import array
 import sys
 
@@ -22,7 +13,6 @@ def show_basic_creation_and_properties():
     """1. Creation + Important Properties"""
     print_header("1. Basic Creation & Properties")
 
-    # Most common types used in DSA:
     #   'i' → signed int (usually 4 bytes)
     #   'I' → unsigned int
     #   'f' → float (4 bytes)

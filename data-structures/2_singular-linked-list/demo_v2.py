@@ -17,7 +17,6 @@ class SingleLinkedList:
         itr = self.head
         while itr.next:
             itr = itr.next
-
         itr.next = nn
 
     def print(self):

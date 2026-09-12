@@ -1,14 +1,3 @@
-# ----------------------------------------------------------------------------
-# File        : array_list_vs_numpy.py
-# Author      : Zahid
-# Created     : February 2025
-# Description : Comparison and usage examples of:
-#               1. Python built-in list (dynamic array)
-#               2. NumPy ndarray (fixed-type, vectorized, high-performance array)
-#
-# Goal: Understand when to use list vs NumPy in DSA / data tasks
-# ----------------------------------------------------------------------------
-
 import time
 import sys
 import numpy as np
