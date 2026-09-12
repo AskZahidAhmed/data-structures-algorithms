@@ -1,13 +1,9 @@
-# 1. two-sum
+| Key | Value |
+|---|---|
+| Difficulty | Medium |
+| URL | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water) |
+| Tags | Array, Hash Table |
 
----
-comments: true
-difficulty: Medium
-url: [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water)
-tags:
-    - Array
-    - Hash Table
----
 
 ## Problem Statement
 
@@ -111,6 +107,5 @@ class Solution:
 
 - [Arrays](../)
 
----
 
-**Status:** 🔄 In Progress | **Date:** 2026-08-18
+

@@ -1,13 +1,8 @@
-# LC11. Container With Most Water
-
----
-comments: true
-difficulty: Medium
-url: [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water)
-tags:
-    - Greedy
-    - Array
-    - Two Pointers
+| Key | Value |
+|---|---|
+| difficulty | Medium |
+| url | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water) |
+| tags | Greedy, Array, Two Pointers |
 ---
 
 <!-- problem:start -->
