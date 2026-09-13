@@ -1,7 +1,7 @@
 ---
-comments: true
+problems: 11. Container With Most Water
 difficulty: Medium
-url: [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water)
+url: https://leetcode.com/problems/container-with-most-water
 tags:
     - Greedy
     - Array
